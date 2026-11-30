@@ -153,8 +153,36 @@ Two steps:
 *leading strand* = synthesized continuously toward the replication fork
 *lagging strand* = synthesized discontinuously in short segments called *Okazaki fragments* away from the replication fork
 
+**Trombone model of DNA replication**
+- DNA polymerase III does not actually travel along the DNA strands
+- DNA polymerase III has a sliding clamp to hold the DNA in place as it is spooled through the polymerase
+- The complex is called *replisome*
 
+**Proof reading by DNA polymerase I and III**
+- DNA polymerase I also "proof reads" the synthesized strand in the 3' to 5' direction, removing any incorrect base pairs
+- DNA polymerase III then replaces the error with the correct nucleotide
 
+**DNA replication in Circular chromosomes**
+- as the replication fork moves in both directions, torsion can form during
+- *topoisomerase* enzyme is stationed along that molecule that will make transient nicks in order to relieve the torsion
+- The newly replicated chromosomes are intertwined, and so topoisomerase nicks both DNA strands in order to separate the two daughter molecules
+
+**DNA replication in eukaryotes**
+- eukaryotes have long linear chromosomes, and all DNA needs to be replicated in the S phase. It would take too long if each chromosome had only one origin of replication. So instead there are multiple origins of replications called *autonomous replication sequences (ARS)*
+- So there are multiple replication bubbles and bidirectional replication continues until termini are reached, and the replication bubbles join together
+
+In linear chromosomes, telomeres are present at the ends of each chromosomes and contain repeat units of one sequence (in humans, it is TTAGGG)
+- During DNA replication at the ends of the chromosome, when the RNA primer is removed, no more DNA can be added because there is no 3' OH for synthesis
+- this leads to a loose single-strand DNA that would be removed by enzymes
+- So, telomeres "absorb" the loss so that critical information are not immediately affected
+- telomeres slightly shorten at each cell division
+
+**Telomerase**
+1. telomerase binds to the parent strand and extends the 3' end of the parent strand
+2. translocated along the parent strand (in the 3' direction) allowing further extension
+3. telomerase releases, and primase adds an RNA primer
+4. DNA polymerase III fills the gap
+5. DNA polymerase I replaces the RNA primer
 # Genetic code
 
 **Gene expression**
@@ -206,7 +234,7 @@ This is only true only if the mutation does not affect the majority of amino aci
 ![[Pasted image 20261121211357.png]]
 
 
-## Transcription
+# Transcription
 
 **Transcription** = the process by which the polymerization of ribonucleotides guided by the complementary base pairings produces an RNA transcript of a gene
 - going from DNA to mRNA
@@ -222,6 +250,31 @@ This is only true only if the mutation does not affect the majority of amino aci
 In DNA, the start and stop codons are nested within the promoter and terminator regions. The mRNA transcribes the region between the promoter and terminator, including the start and stop codons. The region between the stop and start codons is the *open reading frame* (ORF)
 
 ![[Pasted image 20261125133325.png]]
+
+### Initiation and elongation
+
+The promoter region is recognized by RNA polymerase
+
+![[Pasted image 20261129181715.png]]
+
+1. sigma factor + RNA polymerase form the holoenzyme and attaches to the promoter region
+2. sigma factor releases RNA polymerase which unwinds the DNA. using the template strand to synthesize RNA in the 5' to 3' direction, ending at the terminator
+3. the transcription bubble moves along DNA, elongating the mRNA. Reformation of DNA helix displaces the mRNA
+
+Transcription occurs simultaneously along the length of the DNA
+
+RNA polymerase synthesizes nucleic acids in the 5' to 3' direction, adding on to the 3' ed and releasing the 5' end as it moves along. It uses the bottom strand as the template strand, as it runs in the 3' to 5' direction allowing us to make RNA in the 5' to 3' direction.
+
+### Transcription termination
+The termination signal is encoded in the gene.
+
+Two methods for transcription termination: 
+1. *Rho-dependent*
+	- At the terminator, Rho protein destabilizes the polymerase, causing it to fall off the DNA and release the transcript 
+2. *Rho-independent*
+	1. RNA polymerase synthesizes mRNA in the 5' to 3' direction
+	2. transcription of six adenines causes rapid folding of mRNA into a hairpin shape
+	3. hydrogen bonds between A-U are weaker than between G-C causing release of transcription when RNA polymerase pauses after hairpin formation
 
 
 

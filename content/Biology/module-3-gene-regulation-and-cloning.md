@@ -72,6 +72,15 @@ Separation of DNA fragments can be done through the process of electrophoresis
 
 # Gene regulation in prokaryotes
 
-**Control of gene expression**
-- in prokaryotes, gene expression is regulated at all levels: transcription, RNA processing, RNA stability, translation, post-translation, and protein function
+![[Pasted image 20261129190400.png]]
 
+*+1* = transcription start site
+*-10* and *-35* region = common in prokaryote promoters
+- the -10 and -35 sequences is what the sigma factor is binding to in [[module-2-DNA-and-genetic code#Transcription|Transcription]] 
+
+Not all genes are being transcribed at the same time. 
+- the binding of regulatory proteins to DNA targets controls transcription, by either inhibiting or enhancing transcription
+
+### Lactose utilization in E.coli
+
+Lactose induces expression of the genes required for lactose utilization. 
