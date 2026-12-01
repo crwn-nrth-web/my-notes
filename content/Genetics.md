@@ -21,3 +21,4 @@ tags:
 [[module-1-how-traits-are-transmitted]]
 [[module-2-DNA-and-genetic code]]
 [[module-3-gene-regulation-and-cloning]]
+[[module-4-population-genetics]]
