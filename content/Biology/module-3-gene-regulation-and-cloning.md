@@ -84,3 +84,25 @@ Not all genes are being transcribed at the same time.
 ### Lactose utilization in E.coli
 
 Lactose induces expression of the genes required for lactose utilization. 
+
+There are three lac genes =
+- *Lac Z* = encodes B-galactosidase (lactose $\to$ glucose + galactose)
+- *Lac Y* = encodes permease (transports lactose into the cell)
+- *Lac A* = encodes a transacetylase that adds an acetyl (CH_3 CO) group to lactose 
+
+When lac Z expression is repressed or reduced, the same effect is often observed for lac Y and lac A. This led to the proposal that the three genes are transcribed as part of the same **polycistronic mRNA** = one mRNA with 2 or more transcribed genes on it
+
+**Operon** = a unit of DNA composed of specific genes, plus a promoter and operator, which act in unison to regulate the response of the structural genes to environmental changes
+
+![[Pasted image 20261202160222.png|637]]
+
+The operator is what's going to control whether or not transcription happens.
+
+Mutations in another gene, *lac I*, result in mutants that synthesize B-galactosidase and lac permease even in the absence of lactose. 
+
+**constitutive mutants** = one that result in protein synthesis, irrespective of environmental conditions. 
+
+**Meroploids** = 
+- proteins (including repressors) act in trans, but DNA sites (including promoters and operators) act in cis
+- mutant plasmid operons with mutant chromosomal operons to make partial diploid cells 
+
