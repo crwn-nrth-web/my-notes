@@ -277,5 +277,62 @@ Two methods for transcription termination:
 	3. hydrogen bonds between A-U are weaker than between G-C causing release of transcription when RNA polymerase pauses after hairpin formation
 
 
+# Translation
+
+**Translation** = reading a messenger RNA to build a chain of amino acids (polypeptide) that folds into a functional protein
+- requires mRNA, tRNA with attached amino acid, ribosomes
+
+**tRNA** (Transfer RNA)
+- short, single-stranded RNA molecules 74 t0 95 nucleotides long
+- tRNA do not get translated in any way
+- it can base-pair with itself
+- one end is the anti-codon (three bases that are going to bind to the mRNA) and at the 3' end, there is a covalently attached amino acid
+- some tRNAs contain modified bases
+
+The binding process of the tRNA with its amino acid is done by a family of enzymes called **tRNA synthetase**
+
+Base pairing between an mRNA and tRNA anticodon determines where an amino acid becomes incorporated in a growing polypeptide
+
+![[Pasted image 20261203130533.png|0]]![[Pasted image 20261203131136.png|739]]
+
+**Wobble rules**
+- some tRNAs recognize more than one codon for the amino acid they carry
+- in the case of alanine (ala), only two tRNA molecules are needed: one with anticodon CGC and the other with IGC (I base pairs with A, U or C)
+
+![[Pasted image 20261203131943.png|443]]![[Pasted image 20261203131528.png|421]]
+
+![[Pasted image 20261203132432.png]]
+
+**Ribosomes**
+- complex structures composed of protein and rRNA (ribosomal RNA)
+- they are the sites of protein synthesis
+- there are two subunits for ribosomes: large subunit and small subunit
+- *prokaryote* = 16S ribosomal RNA; *eukaryote* = 18S ribosomal RNA
+
+**Ribosomal functional sites**
+- *A (aminoacyl site)* = brings in the incoming tRNA
+- *P (peptidyl site)* = forms the peptide bond between the two amino acids
+- *E (exit site)* 
+
+**Shine-Dalgarno Sequence** (SD)
+- the Shine Dalgarno sequence is typically located 4 - 10 base pairs before the start codon (AUG)
+- the E.coli *Shine-Dalgarno sequence* (AGGAGG) is specifically recognized by complimentary sequences on the 16S rRNA of the small subunit of the ribosome
+
+![[Pasted image 20261203134016.png|351]] %%iw-row align=center%%
 
 
+##### translation in prokaryotes
+**Initiation**
+1. the small ribosomal subunit (30S) is separated from the large subunit with the help of initiation factors and binds to the Shine Dalgarno sequence of the mRNA. The Shine Dalgarno sequence is base paired to a complementary sequence on the 16S rRNA
+2. Another initiation factor brings in the initiator tRNA carrying *formylmethaline* (F-Met) to the start codon
+3. the large ribosomal unit (50S) joins the complex (such that the tRNA-FMet is placed in the P site of the ribosome) and the initiation factors are released
+
+**elongation**
+1. elongation factors escort the next tRNA into the A site of the ribosome
+2. *peptidyl transferase* catalyzes formation of peptide bond between the carboxyl of F-MET and the amino terminus of the new amino acid. This causes the release of the F-Met from its tRNA
+3. the ribosome moves and the free tRNA moves to the E site
+process repeats
+
+**termination**
+1. when a stop codon is encountered (for which there is no tRNA), a release factor (which recognizes the stop codon) moves into the A site. The polypeptide is released from the tRNA
+2. the mRNA, tRNA and ribosomal subunits all dissociates from each other

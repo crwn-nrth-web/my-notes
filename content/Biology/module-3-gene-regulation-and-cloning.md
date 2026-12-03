@@ -138,3 +138,5 @@ The constitutive operator of the plasmid will cause Z, Y, A to be be expressed i
 
 Nothing can be made from the plasmid, because of the promoter. When lactose is absent, no products are made. When lactose is present, only Y and A are made. Since B-galactosidase is not made, the cell is *not inducible*
 
+# Gene regulation in eukaryotes
+
