@@ -94,15 +94,47 @@ When lac Z expression is repressed or reduced, the same effect is often observed
 
 **Operon** = a unit of DNA composed of specific genes, plus a promoter and operator, which act in unison to regulate the response of the structural genes to environmental changes
 
-![[Pasted image 20261202160222.png|637]]
+![[Pasted image 20261202160222.png|637]]![[Pasted image 20261202191729.png|0]]
+Note that a mutation in the Z gene will only affect Z, and not Y and A
 
-The operator is what's going to control whether or not transcription happens.
+**Promoter** where RNA polymerase binds to start the transcription
+**Operator** where the *lac* repressor binds to block transcription
+**Regulatory gene** (*lac I*) =  produces the *lac* repressor protein
 
-Mutations in another gene, *lac I*, result in mutants that synthesize B-galactosidase and lac permease even in the absence of lactose. 
+When lac repressor (I+) is active, it binds to the operator when there is no lactose to prevent transcription. Lactose complexes with the repressor, so it cannot bind to the operator, allowing transcription.
 
-**constitutive mutants** = one that result in protein synthesis, irrespective of environmental conditions. 
+##### Operator mutants
 
-**Meroploids** = 
-- proteins (including repressors) act in trans, but DNA sites (including promoters and operators) act in cis
-- mutant plasmid operons with mutant chromosomal operons to make partial diploid cells 
+Wild genes = I+ / P+ / O+ / Z+ / Y+ / A+
+
+**constitutive mutants** = one that result in protein synthesis, irrespective of environmental conditions. It is always on
+
+If the nucleotide sequence is changed in the operator (in mutant operator $O^C$), repressor cannot recognize and bind, and lac enzymes are synthesized constitutively. The gene is *not inducible*
+
+Proteins (including repressors) act in *trans* = they can be transported around the cell
+DNA sites (including promoters and operators) act in *cis* 
+
+**Merodiploid** = putting plasmids into E.coli mutated cells
+- promoter and operator can only act on the genes associated with it, i.e. the promoter and operator of the chromosome can only act on the genes in the chromosome
+- the repressor can act from a distance, and can act on both the plasmid and chromosome
+
+> Plasmid = I+ P+ O+ Z- Y- A-
+> Chromosome = I- P+ O+ Z+ Y+ A+
+
+The repressor from the plasmid acting in trans covers all operators. When lactose is absent, both operators are blocked, so no products (Z, Y, A) are made. When lactose is present, the only functional products are made from the chromosome. The cell can metabolize lactose, so the cell is *inducible*.
+
+> Plasmid = I+ P+ O+ Z- Y- A+
+> Chromosome = I- P+ O+ Z+ Y- A+
+
+The repressor from the plasmid is acting on all operators. When lactose is absent, no products are made. When lactose is present, Z and A are produced, but there are no functional Y made. Lactose cannot be brought into the cell, so the cell is *not inducible*.
+
+> Plasmid = I+ P+ O^C Z+ Y+ A+
+> Chromosome = I+ P+ O+ Z- Y+ A+
+
+The constitutive operator of the plasmid will cause Z, Y, A to be be expressed in the presence or absence of lactose. 
+
+> Plasmid = I+ P- O^C Z+ Y+ A+
+> Chromosome = I+ P+ O+ Z- Y+ A+
+
+Nothing can be made from the plasmid, because of the promoter. When lactose is absent, no products are made. When lactose is present, only Y and A are made. Since B-galactosidase is not made, the cell is *not inducible*
 
