@@ -60,7 +60,8 @@ Consciousness here is being defined as being synonymous with having an experienc
 
 The expression "what it is like to be" was introduced by Farrell[^1] and Sprigge[^2] and made popular as a definition of consciousness by [[Nagel-what-is-it-like-to-be]]. 
 
-Tononi's axiom of existence resembles Descartes "I think, therefore I am", but using it as a starting point for ontology =
+Tononi's axiom of existence resembles Descartes "I think, therefore I am", but using it as a starting point for ontology. I wonder why my brain's functions are accompanied by experience, so there must be experience for me to wonder about=
+
 > "I can conceive of not experiencing anything, but then there would not be anything it is like to be, confirming the axiom"
 
 2. **intrinsically** = every experience is intrinsic, i.e. my experience is "for me"
