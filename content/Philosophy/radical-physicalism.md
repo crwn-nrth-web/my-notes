@@ -175,7 +175,5 @@ Chalmers offers a view of consciousness =
 
 
 [^1]: Farrell, B.A. Experience. Mind 59, 170–198 (1950).
-
-[^2]: Sprigge, T.L.S. FInal causes. The Aristotelian Society, 149–170  (1971).
-
+[^2]: Sprigge, T.L.S. Final causes. The Aristotelian Society, 149–170  (1971).
 [^3]: Tononi, G. (Forthcoming). On Being.  Ch. 1: Phenomenal and physical existence.
