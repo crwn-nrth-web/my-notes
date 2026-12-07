@@ -90,7 +90,7 @@ Abstraction = freedom to attach different physical interpretations to mathematic
 
 Generality = having a broad scope of application
 
-Bartha's [^1] version of [[Steiner-on-the-applicability-of-mathematics|Steiner]]'s argument is that the following three propositions are incompatible (p. 6) =
+Bartha's [^1] version of [[Steiner-1998-on-the-applicability-of-mathematics|Steiner]]'s argument is that the following three propositions are incompatible (p. 6) =
 1. purely formal analogies have played a crucial role in many fundamental discoveries
 2. purely formal analogies contribute nothing to the plausibility of a physical hypothesis
 	(a) purely formal analogies are based on mathematical similarities with no physical significance

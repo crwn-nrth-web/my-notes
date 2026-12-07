@@ -1,12 +1,12 @@
 ---
-title: Steiner-on-the-applicability-of-mathematics
+title: Steiner-1998-on-the-applicability-of-mathematics
 draft: false
 tags:
   - philosophy
   - source
 ---
 > [!source|i:arrow-up-right-from-square c:a7c080]
-> Steiner, excerpt from “Introduction” and "Chapter 4: Pythagorean analogies in physics" (p. 76 - 90), *The Applicability of Mathematics as a Philosophical Problem*
+> Steiner (1998), excerpt from “Introduction” and "Chapter 4: Pythagorean analogies in physics" (p. 76 - 90), *The Applicability of Mathematics as a Philosophical Problem*
 
 > “To the extent that "naturalism" rejects any anthropocentric point of view (and I think all forms of naturalism do) - then this book challenges naturalism. This makes the book consistent with natural theology, but there are many positions available that are neither naturalist nor theological.” (Steiner, Introduction, p. 10)
 

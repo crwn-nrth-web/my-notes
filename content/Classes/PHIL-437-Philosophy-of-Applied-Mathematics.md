@@ -15,7 +15,7 @@ tags:
 **Philosophy of mathematics** aims to learn about the nature of maths itself and is concerned with questions, such as = do numbers exist? how can we have knowledge of mathematical entities?
 
 - *Pythagoreanism* = the world is math
-	- [[Steiner-on-the-applicability-of-mathematics]]
+	- [[Steiner-1998-on-the-applicability-of-mathematics]]
 	- [[Tegmark-Mathematical-Universe]]
 - *Mathematical structuralism* = math represents structure, which composes mathematical reality (e.g. natural number system)
 	- [[Shapiro-1983-mathematics-and-reality]]

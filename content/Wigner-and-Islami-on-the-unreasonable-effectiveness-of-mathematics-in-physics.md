@@ -46,7 +46,7 @@ This paper was originally a lecture, in the Richard Courant Lecture in Mathemati
 
 Wigner's conclusion (and answer to the Applicability Problem) is that the effectiveness of mathematics in the natural science is unreasonable, i.e. there is no rational explanation for the Applicability Problem.
 
-[[Steiner-on-the-applicability-of-mathematics]] (1998) [^4] reconstructs Wigner's argument = ^9a17ab
+[[Steiner-1998-on-the-applicability-of-mathematics]] (1998) [^4] reconstructs Wigner's argument = ^9a17ab
 1. Mathematical concepts arise from the aesthetic impulse in humans. 
 2. It is unreasonable to expect that what arises from the aesthetic impulse in humans should be significantly effective in physics. 
 3. Nevertheless, a significant number of these concepts are significantly effective in physics. 

@@ -16,7 +16,7 @@ tags:
 **Thesis** = Tegmark argues that with a broad definition of mathematics, the External Reality Hypothesis implies the Mathematical Universe Hypothesis. 
 
 **Tegmark's Pythagoreanism** = "our universe is mathematics in a well-defined sense" (p. 1)
-- he does not endorse the anthropocentric view of mathematics that [[Steiner-on-the-applicability-of-mathematics]] endorses
+- he does not endorse the anthropocentric view of mathematics that [[Steiner-1998-on-the-applicability-of-mathematics]] endorses
 - it makes sense that mathematics describes our physical theories because the world is maths
 
 Tegmark also argues for **complete mathematical democracy** = "that mathematical existence and physical existence are equivalent, so that all mathematical structures have the same ontological status.” (Tegmark, 2008, p. 16) 

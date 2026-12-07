@@ -46,7 +46,7 @@ In fact, quantization of quantum mechanics is still an active research project, 
 
 [[Wigner-and-Islami-on-the-unreasonable-effectiveness-of-mathematics-in-physics|wigner-on-the-unreasonable-effectiveness-of-mathematics-in-physics]] wonders "why should the world care about mathematical beauty?" 
 
-A version of this from [[Steiner-on-the-applicability-of-mathematics]] (1998) [^2] =
+A version of this from [[Steiner-1998-on-the-applicability-of-mathematics]] (1998) [^2] =
 1. Mathematical concepts arise from the aesthetic impulse in humans.
 2. It is unreasonable to expect that what arises from the aesthetic impulse in humans should be significantly effective in physics.
 3. Nevertheless, a significant number of these concepts are significantly effective in physics.  
