@@ -24,6 +24,8 @@ The disagreement Batterman has with the mapping accounts is that these focus on 
 
 > “taking the thermodynamic limit is an explanatory essential mathematical operation, then this is a case in which, while we have a genuine mathematical explanation of physical phenomenon, there is no appeal to the existence of mathematical entities or their properties.” (Batterman, 2010, p. 7)
 
+Consider throwing a bunch of sticks into the air. When we freeze the scene as they are in free fall, we will find that there are more sticks near the horizontal than vertical orientation. This is because there are many ways for the stick to be horizontal (spin it around in a horizontal plane), but only two ways to be vertical (up or down). This explanation for the physical distribution of sticks is dependent on geometrical (mathematical) facts
+
 #### Idealizations
 
 Batterman is strong on his opinion of idealizations that they are "necessarily false" and that "nothing in the physical world actually corresponds to the idealization".
@@ -42,6 +44,7 @@ Non-Galilean idealizations are characterized by *singular limits*  which makes i
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | (in principle) eliminable or de-idealizble                                                                                                                                                       | explanatorily essential and non-eliminable idealization                                                                                                        |
 | you can start with an idealized simplified model and can (in principle) de-idealize by adding back in the omitted real-world variables (such as air resistance or friction) to increase accuracy | in thermodynamics, treating matter in ways known to be false (like infinite limits) is the only way the math yields an explanation (it cannot be de-idealized) |
+Sometimes a model is a better explanation because of, rather than in spite of, it being highly idealized and providing little (if any) accurate information about the physical situation.
 
 #### Batterman on regularities
 
