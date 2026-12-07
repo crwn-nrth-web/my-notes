@@ -16,7 +16,7 @@ tags:
 
 - *Pythagoreanism* = the world is math
 	- [[Steiner-1998-on-the-applicability-of-mathematics]]
-	- [[Tegmark-Mathematical-Universe]]
+	- [[Tegmark-2007-Mathematical-Universe]]
 - *Mathematical structuralism* = math represents structure, which composes mathematical reality (e.g. natural number system)
 	- [[Shapiro-1983-mathematics-and-reality]]
 	- [[structural-realism|scientific-structural-realism]]

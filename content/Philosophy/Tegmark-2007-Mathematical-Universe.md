@@ -1,15 +1,15 @@
 ---
-title: Tegmark-Mathematical-Universe
+title: Tegmark-2007-Mathematical-Universe
 draft: false
 tags:
   - philosophy
   - source
 ---
 **Assumptions**
-- **External Reality Hypothesis** (ERH) = “there exists an external physical reality completely independent of us humans.” (Tegmark, 2008, p. 1)
-- **Mathematical Universe Hypothesis** (MUH) = “our physical world is an abstract mathematical structure.” (Tegmark, 2008, p. 1)
-- **scientific realism** = "physics theories aim to describe how this assumed external reality *works*" (p. 1)
-- **reductionism** = hierarchical relations of theories 
+- *External Reality Hypothesis* (ERH) = “there exists an external physical reality completely independent of us humans.” (Tegmark, 2008, p. 1)
+- *Mathematical Universe Hypothesis* (MUH) = “our physical world is an abstract mathematical structure.” (Tegmark, 2008, p. 1)
+- *scientific realism* = "physics theories aim to describe how this assumed external reality *works*" (p. 1)
+- *reductionism* = hierarchical relations of theories 
 
 > “physics has come to focus on the way the external reality works (described by regularities known as laws of physics) rather than on the way it is (the subject of initial conditions).” (Tegmark, 2008, p. 2)
 

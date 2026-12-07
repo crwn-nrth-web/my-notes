@@ -24,7 +24,6 @@ The concept of the mind is a *mongrel* concept. Mongrel concepts are still attac
 - [[Neural-correlates-of-consciousness]]
 - [[Thaggard-NBC-theory-of-consciousness]]
 - [[Dennett-Multiple-draft-model]]
-- [[Panpsychism]]
 - [[radical-physicalism]]
 - [[animal-and-artificial-consciousness]]
 - embodied phenomenology
