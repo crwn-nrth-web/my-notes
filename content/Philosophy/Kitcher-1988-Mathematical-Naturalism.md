@@ -14,6 +14,10 @@ Kitcher takes the foundationalist programs to have failed at their own goal of d
 His naturalism argues that elementary mathematical knowledge arises from interaction with the physical world, and later the practice grows through rational, historically traceable steps.
 
 **Naturalist account of mathematical knowledge** =
+
+> 
+
+
 > “Our present body of mathematical beliefs is justified in virtue of its relation to a prior body of beliefs; that prior body of beliefs is justified in virtue of its relation to a yet earlier corpus; and so it goes. Somewhere, of course, the chain must be grounded. . . [there is] a state of rudimentary mathematical knowledge in which people are justified through their perceptual experiences in situations where they manipulate their environments. . . . What naturalism has to show is that contemporary mathematical knowledge results from this primitive state through a sequence of rational transitions” (Kitcher, 1988, p. 299)
 
 Mathematical knowledge is passed down through a community, and each stage is justified by the previous one. 
@@ -37,6 +41,6 @@ Science is assumed to be of external transitions, and mathematics to be of inter
 
 Kitcher makes arguments to remove the need for **rational intuitions** = direct, mental grasp of a self-evident, logical, or mathematical truth as a source of  a priori knowledge. 
 
-> “if we treat mathematics as an idealized science of human operations.33 The ultimate subject matter of mathematics is the way in which human beings structure the world, either through performing crude physical manipulations or through operations of thought.” (Kitcher, 1988, p. 313)
+> “if we treat mathematics as an idealized science of human operations. The ultimate subject matter of mathematics is the way in which human beings structure the world, either through performing crude physical manipulations or through operations of thought.” (Kitcher, 1988, p. 313)
 
 > “Mathematical progress, in a nutshell, consists in constructing a systematic and idealized account of the operations that humans find it profitable to perform in organizing their experience.” (Kitcher, 1988, p. 315)
