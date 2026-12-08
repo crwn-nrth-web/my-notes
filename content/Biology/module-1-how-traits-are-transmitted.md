@@ -150,7 +150,7 @@ $$P(A \text{ or } B) = A + B$$
 - Matings between individuals that differ in two traits, where alleles of two genes act independently in dominant and recessive manner
 - Number of gametes = $2^n$ where (2 = diploid, n = number of genes/traits examined)
 
-A **Dihybrid** is the heterozygous offspring of two true breeding parents at two different genes ($AaBb$) i.e. $AABB \times aabb = AaBb$
+A **Dihybrid** is the heterozygous offspring of two true breeding parents of two different genes ($AaBb$) i.e. $AABB \times aabb = AaBb$
 
 A dihybrid cross results in new phenotypic combinations.
 
@@ -160,7 +160,6 @@ The Law of segregation means that we can treat a dihybrid cross as two monohybri
 ![[Pasted image 20260916233650.png|317]]
 For dihybrid test cross breeding, two tests will need to be done using the homozygous recessive genotype of each gene.
 - e.g. for two genes (t and d) = perform two test crosses with genotype $ttDD$ and $TTdd$
- 
 
 ##### Branching Diagrams
 **Law of independent Assortment** = During the gamete formation, different pairs of alleles segregate independently of each other.
@@ -382,7 +381,7 @@ Genes are transmitted from organism to organisms via two major processes
 
 **Germ cells** (Gamete cells) = pockets of specialized cells (2n) incorporated into ovaries and testes. These germ cells undergo meiosis to form gametes (egg and sperm). In humans, gametes are haploid (n).
 ![[Pasted image 20260927215840.png|562]]![[Pasted image 20260927220211.png|555]]![[Pasted image 20261002222131.png|566]]
-What occurs in meiosis but not mitosis that enables genetic information to be exchanged?
+*What occurs in meiosis but not mitosis that enables genetic information to be exchanged?*
 - Homologous chromosomes only form tetrads during the process of meiosis in prophase I
 #### Mitosis in the cell cycle
 ![[Pasted image 20261002192248.png|353]]
