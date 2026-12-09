@@ -162,12 +162,12 @@ Two steps:
 - DNA polymerase I also "proof reads" the synthesized strand in the 3' to 5' direction, removing any incorrect base pairs
 - DNA polymerase III then replaces the error with the correct nucleotide
 
-**DNA replication in Circular chromosomes**
+### DNA replication in circular chromosomes
 - as the replication fork moves in both directions, torsion can form during
 - *topoisomerase* enzyme is stationed along that molecule that will make transient nicks in order to relieve the torsion
 - The newly replicated chromosomes are intertwined, and so topoisomerase nicks both DNA strands in order to separate the two daughter molecules
 
-**DNA replication in eukaryotes**
+### DNA replication in Eukaryotes / linear chromosomes
 - eukaryotes have long linear chromosomes, and all DNA needs to be replicated in the S phase. It would take too long if each chromosome had only one origin of replication. So instead there are multiple origins of replications called *autonomous replication sequences (ARS)*
 - So there are multiple replication bubbles and bidirectional replication continues until termini are reached, and the replication bubbles join together
 
@@ -208,7 +208,6 @@ Moving from 5' to 3' end of an mRNA, each successive codon is sequentially inter
 **Finding the Open Reading Frame**
 - starting from the 5' end, look for the start codon *ATG*
 - the Open Reading Frame is between the start and stop codon
-
 ### Frameshift mutations
 
 **Frameshift mutations** = changes that alter the grouping of nucleotides into codons
