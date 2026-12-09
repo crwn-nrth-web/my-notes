@@ -440,7 +440,8 @@ Germ cells undergo two successive nuclear divisions: meiosis I and meiosis II
 - 24 chromatids in metaphase I
 - 6 chromatids in a gamete
 
-##### Variation in meiosis - Oogenesis
+#### Variation in meiosis - Oogenesis
+
 **Oogenesis** is the biological process of forming mature female gametes (egg cells) inside the ovaries. Instead of going from one cell to two to four cells, we go from one diploid cell to one haploid cell.
 1. diploid germ cells undergoes mitosis producing a **primary oocyte**
 2. primary oocyte undergo meiosis I, producing one **secondary oocyte** and one **polar body** which disintegrates
@@ -476,13 +477,12 @@ we need evidence that inheritance of genes corresponds to inheritance of chromos
 - he looked at a gene determining eye color that resides in the X chromosome of drosophila 
 - he found a mutant white-eyed male among thousands wild type red-eyed flies
 
-#### Non-disjunction
+### Non-disjunction
 
 **Non-disjunction** (Error in segregation) = when the X chromosome fails to separate properly during meiosis I or II, leading to abnormal eggs.
 - **diplo-X** = some eggs will inherit two X chromosomes. If fertilized by a Y sperm, this can lead to Klinefelter syndrome XXY
 - **nullo-X** = some eggs will inherit no X chromosomes. If fertilized by a X sperm, this can lead to turner syndrome XO
-
-##### Aneuploidy
+#### Aneuploidy
 
 **Aneuploidy** = results from the loss or gain of one or more chromosomes
 
@@ -492,7 +492,7 @@ we need evidence that inheritance of genes corresponds to inheritance of chromos
 - **Trisomic** = individuals having one additional chromosome in addition to the diploid set ($2n+1$)
 - **Tetrasomic** = individuals having four copies of a particular chromosome ($2n+2$)
 
-###### Aneuploidy in meiosis
+##### Aneuploidy in meiosis
 
 **Autosomal aneuploidy** = abnormal number of non-sex chromosomes
 - autosomal monosomy is generally lethal in humans
@@ -506,7 +506,7 @@ we need evidence that inheritance of genes corresponds to inheritance of chromos
 
 **Non-disjunction in meiosis II** results in half normal, half aneuploids
 ![[Pasted image 20261016162718.png|261]]
-**Aneuploidy in Sex chromosomes**
+##### Aneuploidy in Sex chromosomes
 - there must be at least one X for viability, known as gene dosage
 - **Gene dosage** = number of copies of a gene present in a cell
 
@@ -538,14 +538,14 @@ Klinefelter syndrome can occur from the male parent, but only if there is non-di
 **XYY** = normal, fertile males
 
 **OY** = Lethal
-###### Aneuploidy in mitosis
+##### Aneuploidy in mitosis
 - Aneuploids can results from mitotic non-disjunction or from chromosome loss
 	- anaphase non-disjunction = results in one trisomic cell and one monosomic cell
 	- chromosome loss during anaphase = results in one monosomic cell and one normal cell
 		- this can result in non-lethal turner syndrome females
 - This occurs early in embryo development after fertilization (e.g. during the first mitotic division)
 
-##### Euploidy
+#### Euploidy
 
 **Euploidy** is related to complete sets of chromosomes
 - most eukaryotes are diploids
