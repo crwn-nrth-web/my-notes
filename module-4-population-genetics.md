@@ -68,9 +68,28 @@ etc.
 
 **Relative fitness** (RF) ranges from 0 to 1
 ![[Pasted image 20261208181119.png|304]]
+# Genes and Mutations
 
+**Mutations** are heritable changes in base sequences that modify the information content in the brain
+- spontaneous mutations occur at a very low rate
+- in multicellular organisms, only mutations in germ cells will be passed along to offspring. Mutations in somatic cells are only passed onto the daughter cells in that individual
 
-*Chi square test*
-$$\chi^2 = \sum \frac{o-e^2}{e}$$
+**Mutagen** is any physical or chemical agent that raises the frequency of mutation above the spontaneous rate
 
+**Classes of DNA mutation**
+1. *substitution*
+	- *transition* = switching purine for purine ($A \leftrightarrow G$) or pyrimidine for pyrimidine ($U \leftrightarrow C$)
+	- *transversion* = switching purine for pyrimidine, or pyrimidine for purine
+2. *deletion*
+3. *insertion*
+4. *inversion* = when a segment breaks off and reattaches in reverse order
+5. *reciprocal translocation* = part of one chromosome has been replaced with a region from another chromosome
 
+Deletions or insertions that are not in groups of threes can change the reading frame
+
+**Process of DNA mutation**
+1. *Depurination* = removal of a purine base, allowing substitution of another base during replication
+2. *Deamination* = (by nitrous oxide) causes transition substitution during replication
+	- half of the daughter cells will have this mutation
+3. *ionizing radiation* (x-rays and gamma rays) break the DNA backbone, leading to deletions
+4. *UV radiation* = creates thymine dimmers, causing a kink in the DNA strand and preventing replication of that strand by DNA polymerase
