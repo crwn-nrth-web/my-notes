@@ -275,7 +275,7 @@ Two methods for transcription termination:
 	2. transcription of six adenines causes rapid folding of mRNA into a hairpin shape
 	3. hydrogen bonds between A-U are weaker than between G-C causing release of transcription when RNA polymerase pauses after hairpin formation
 
-### Prokaryote vs Eukaryote
+### Transcription in Eukaryotes
 In prokaryotes, genes are WYSIWYG (what you see is what you get) = mRNA and proteins can be directly deduced from the DNA sequence
 
 In eukaryotes, RNA processing after transcription produces a mature mRNA
