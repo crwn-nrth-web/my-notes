@@ -262,7 +262,7 @@ The promoter region is recognized by RNA polymerase
 
 Transcription occurs simultaneously along the length of the DNA
 
-RNA polymerase synthesizes nucleic acids in the 5' to 3' direction, adding on to the 3' ed and releasing the 5' end as it moves along. It uses the bottom strand as the template strand, as it runs in the 3' to 5' direction allowing us to make RNA in the 5' to 3' direction.
+RNA polymerase synthesizes nucleic acids in the 5' to 3' direction, adding on to the 3' end and releasing the 5' end as it moves along. It uses the bottom strand as the template strand, as it runs in the 3' to 5' direction allowing us to make RNA in the 5' to 3' direction.
 
 ### Transcription termination
 The termination signal is encoded in the gene.
@@ -272,13 +272,33 @@ Two methods for transcription termination:
 	- At the terminator, Rho protein destabilizes the polymerase, causing it to fall off the DNA and release the transcript 
 2. *Rho-independent*
 	1. RNA polymerase synthesizes mRNA in the 5' to 3' direction
-	2. transcription of six adenines causes rapid folding of mRNA into a hairpin shape
+	2. transcription of six adenines (A) causes rapid folding of mRNA into a hairpin shape
 	3. hydrogen bonds between A-U are weaker than between G-C causing release of transcription when RNA polymerase pauses after hairpin formation
 
 ### Transcription in Eukaryotes
 In prokaryotes, genes are WYSIWYG (what you see is what you get) = mRNA and proteins can be directly deduced from the DNA sequence
 
-In eukaryotes, RNA processing after transcription produces a mature mRNA
+The general process of making the transcript is the same as in prokaryotes. However, eukaryotes undergo a variety of post-translational modifications
+1. as the transcript is made, a methylated cap is added to the 5' end
+	- special capping enzyme adds the cap which is a guanidine nucleotide in reverse orientation (a 5' to 5' linkage)
+	- methyl transferase then adds methyl groups to the cap
+2. a poly-A tail is added to the 3' end
+	- During termination, once a specific sequence is transcribed, ribonuclease enzyme recognizes it and cleaves the primary transcript
+	- poly-A polymerase then adds 100-200 adenosines (As) to the 3' end. 
+3. eukaryotes experience RNA splicing (removal of introns)
+	- *introns* = found in a gene's DNA but not in the mature mRNA. They are removed from the primary transcript
+	- *exons* = found in both the DNA and mature mRNA. They are the coding sequence for the protein product
+	- splicing is carried out by a complex known as *spliceosome*, although some RNA are self-splicing
+
+Eukaryotes need to add a cap and tail:
+- to protect mRNA from degradation , since transcription occurs in the nucleus and translation in the cytoplasm, whereas for prokaryotes, transcription and translation can occur simultaneously
+- to enable ribosomes to initiate translation
+
+**Alternative splicing** = introns allow for alternative splicing, where splicing may occur between the splice donor site of one intron and the acceptor site of a different intron downstream
+- this allows one gene to produce multiple different mRNA transcripts and proteins by joining exons in different combinations
+
+**Trans-splicing** = introns also allow for trans-splicing, which is a form of alternative splicing in which an exon from one transcript can be joined to an exon from a different chromosome
+
 
 # Translation
 
@@ -310,7 +330,14 @@ Base pairing between an mRNA and tRNA anticodon determines where an amino acid b
 - complex structures composed of protein and rRNA (ribosomal RNA)
 - they are the sites of protein synthesis
 - there are two subunits for ribosomes: large subunit and small subunit
-- *prokaryote* = 16S ribosomal RNA; *eukaryote* = 18S ribosomal RNA
+
+|            | subunit | rRNA      | Ribosome |
+| ---------- | ------- | --------- | -------- |
+| Prokaryote | large   | 23S<br>5S | 50S      |
+|            | small   | 16S       | 30S      |
+| Eukaryote  | large   | 28S<br>5S | 60S      |
+|            | small   | 18S       | 40S      |
+
 
 **Ribosomal functional sites**
 - *A (aminoacyl site)* = brings in the incoming tRNA
@@ -324,7 +351,8 @@ Base pairing between an mRNA and tRNA anticodon determines where an amino acid b
 ![[Pasted image 20261203134016.png|351]] %%iw-row align=center%%
 
 
-##### translation in prokaryotes
+### translation in prokaryotes (E.coli)
+
 **Initiation**
 1. the small ribosomal subunit (30S) is separated from the large subunit with the help of initiation factors and binds to the Shine Dalgarno sequence of the mRNA. The Shine Dalgarno sequence is base paired to a complementary sequence on the 16S rRNA
 2. Another initiation factor brings in the initiator tRNA carrying *formylmethaline* (F-Met) to the start codon
@@ -339,3 +367,16 @@ process repeats
 **termination**
 1. when a stop codon is encountered (for which there is no tRNA), a release factor (which recognizes the stop codon) moves into the A site. The polypeptide is released from the tRNA
 2. the mRNA, tRNA and ribosomal subunits all dissociates from each other
+
+### translation in Eukaryotes
+
+The difference in translation in Eukaryotes is in the initiation phase
+- small ribosomal unit (40S) recognizes and binds to the 5' methylated cap. It then scans along the mRNA until it finds the initiation of translation sequence (start codon)
+- initiator tRNA carries Met (not F-Met)
+
+**polyribosome** = a complex of several ribosomes translating the same mRNA
+
+Another difference of prokaryote vs eukaryotes:
+- in prokaryotes, replication, translation, and transcription all occur in the cytoplasm. As soon as enough transcript is made, translation can begin. mRNA is short-lived (seconds)
+- in eukaryotes, replication and translation occur in the nucleus, and translation occurs in the cytoplasm. mRNA is long-lived (minutes to hours)
+
