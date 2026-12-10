@@ -345,7 +345,7 @@ Base pairing between an mRNA and tRNA anticodon determines where an amino acid b
 - *E (exit site)* 
 
 **Shine-Dalgarno Sequence** (SD)
-- the Shine Dalgarno sequence is typically located 4 - 10 base pairs before the start codon (AUG)
+- the Shine Dalgarno sequence is typically located 4 - 10 base pairs before the start codon (AUG) in prokaryotes
 - the E.coli *Shine-Dalgarno sequence* (AGGAGG) is specifically recognized by complimentary sequences on the 16S rRNA of the small subunit of the ribosome
 
 ![[Pasted image 20261203134016.png|351]] %%iw-row align=center%%
@@ -380,3 +380,25 @@ Another difference of prokaryote vs eukaryotes:
 - in prokaryotes, replication, translation, and transcription all occur in the cytoplasm. As soon as enough transcript is made, translation can begin. mRNA is short-lived (seconds)
 - in eukaryotes, replication and translation occur in the nucleus, and translation occurs in the cytoplasm. mRNA is long-lived (minutes to hours)
 
+modifications that can occur to the protein after translation:
+- enzyme removes methionine
+- cleavage of long polypeptides into smaller polypeptides
+- addition of chemical constitutes to amino acid
+
+# Effects of mutations on gene expression
+
+Depending on where it occurs, a mutation can be harmful, insignificant or beneficial
+
+**Within the coding sequence**
+- *Frameshift mutation* = adding or deleting a nucleotide that shifts the reading frame and affects downstream amino acids
+- *silent mutation* = changing the third base pair, but because of degeneracy, there is no change in the amino acid (GCA $\to$ GCC = Ala) and hence there is no change in the phenotype 
+- *Missense mutation* = changing the first base pair such that there is a change in amino acid
+- *Nonsense mutation* = changing a base pair such that it becomes a stop codon (CAA $\to$ UAA)
+
+All of these produce changes to the genotype (forming new alleles) but they may or may not cause changes in phenotype
+
+Example: sickle cell anemia is the result of a single missense mutation in the beta-globin polypeptide chain
+
+**Outside the coding sequence**
+- changing the promoter sequence = the polymerase may not recognize it anymore, preventing transcription. Or it can benefit transcription, making it bind more strongly / make more transcript, etc.
+- changing an intron = can prevent it from being spliced, making it an exon

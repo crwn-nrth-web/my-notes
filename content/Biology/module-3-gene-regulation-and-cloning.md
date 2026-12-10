@@ -6,6 +6,8 @@ tags:
 ---
 > [[Genetics]] 
  
+# Recombinant DNA and cloning
+
  **molecular cloning** = the process of using living cells to make many exact replicas of a fragment of foreign DNA
  1. take a DNA fragment and insert it into a specialized chromosome-like carrier called a *vector*
  2. transfer the vector with its insert into cells. Copies will be made through replication. These copies are known as *DNA clones*
@@ -20,7 +22,6 @@ tags:
 - this restricts what type of DNA can exist in the host
 
 Restriction enzymes can be used in gene cloning to cut DNA at specific target sequences so scientists can splice DNA fragments from different sources to form recombinant DNA
-
 
 **Type II REN** = specific type of restriction enzyme that recognizes inverted palindromic sequences in DNA. When they cut within these sequences, they leave either cohesive (sticky) ends or blunt ends
 
@@ -81,7 +82,7 @@ Separation of DNA fragments can be done through the process of electrophoresis
 Not all genes are being transcribed at the same time. 
 - the binding of regulatory proteins to DNA targets controls transcription, by either inhibiting or enhancing transcription
 
-### Lactose utilization in E.coli
+### Lactose utilization in E.coli - Lac Operan
 
 Lactose induces expression of the genes required for lactose utilization. 
 
