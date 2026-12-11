@@ -141,3 +141,32 @@ Nothing can be made from the plasmid, because of the promoter. When lactose is a
 
 # Gene regulation in eukaryotes
 
+Eukaryotes generally do not organize their genes into operons because of the way they carry out translation.
+
+### Control of transcription
+
+1. cis acting elements = **Enhancer** influences transcription of a gene even when reversed or moved from it
+2. trans acting elements = **transcription factors** produced by the transcription/translation of other genes bind to the enhancer and promoter controlling the gene
+
+In eukaryotes, three RNA polymerase transcribe different sets of genes
+
+**RNA polymerase II** = protein-encoding (structural) genes are transcribed by RNA polymerase II
+
+**Promoter elements**
+- *core promoter* is very close to the gene coding region and contains
+	- initiation site where transcription begins (+1)
+	- TATA box consisting of roughly seven nucleotides. It sits around -30 region in eukaryotes
+- *enhancer* = regulatory site that can be located far away from the core promoter
+
+**Basal factors** are required for binding to the promoter and to maintain a basal level of transcription
+- TATA box binding proteins (*TBPs*) bind to the TATA box. They are essential to the initiation of transcription for all class II genes with a TATA box
+- TATA box binding associated factors (*TAFs*) bind to the promoter sequentially
+- RNA polymerase II then binds to the promoter and transcription begins
+
+**Transcriptional activators** bind to the enhancer sequences and can increase transcription 100-fold or more above the basal level
+- one part binds to the DNA and the other interacts with the transcriptional factors 
+- *coactivators* integrate signals from activators, and basal factors in response, position RNA polymerase at the start of transcription
+
+**Transcriptional repressors** diminish transcriptional activity
+- *competition* = may bind to enhancer element blocking activators to prevent enhancement, or
+-  *silencers* = may bind to other specific DNA-encoded sequences to diminish transcription
