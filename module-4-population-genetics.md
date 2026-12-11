@@ -85,7 +85,12 @@ etc.
 2. *deletion*
 3. *insertion*
 4. *inversion* = when a segment breaks off and reattaches in reverse order
+	- half circle (180') rotation of a chromosomal region that can occur following two double strand breaks
+	- paracentric inversion = exclude the centromere
+	- pericentric inversion = includes the centromere
 5. *reciprocal translocation* = part of one chromosome has been replaced with a region from another chromosome
+
+![[Pasted image 20261210234613.png|855]]![[Pasted image 20261210234622.png]]
 
 Deletions or insertions that are not in groups of threes can change the reading frame
 
@@ -102,3 +107,11 @@ Deletions or insertions that are not in groups of threes can change the reading 
 
 **Gene dosage** = the number of times a given gene is present in the genome
 - a deletion of an entire gene or even a segment of a gene results in a single does of that gene product in an otherwise diploid individual (who normally would have two doses)
+
+**Duplications** increase the copy number of a particular chromosomal region
+- *tandem duplications* lie adjacent to each other, either in the same order or in reverse order
+- *non tandem duplications* two or more copies are not adjacent to each other, and may lie far apart on the same chromosome or different chromosomes
+
+![[Pasted image 20261210234236.png|382]] %%iw-row align=center%%
+
+Unequal crossing over between duplication increases or decreases gene copy nmber 
