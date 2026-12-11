@@ -23,8 +23,3 @@ tags:
 [[module-3-gene-regulation-and-cloning]]
 [[module-4-population-genetics]]
 
-If 35% of the bases in a region of the mouse genome are cytosine, what percentage in that region are adenine?
-
-
-start codon 5' AUG
-anti codon 5' CAU

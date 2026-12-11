@@ -33,6 +33,10 @@ $$\text{computing genotype frequencies} =\frac{\text{individuals possessing the 
 $$\text{computing phenotype frequencies} =\frac{\text{individuals possessing the phenotype}}{\text{total number of individuals in a sample}}$$
 **computing allele frequencies**
 
+For N diploid individuals:
+$$p = \frac{2AA + Aa}{2N}$$
+$$q = \frac{2aa + Aa}{2N}$$
+
 > A population of 410 organisms contains the alleles P and p. In this population, 113 are homozygous dominant (PP), 217 are heterozygous (Pp), and 80 are homozygous recessive (pp). What is the allele frequency of P?
 
 total number of alleles in the population = $410 \times 2 = 820$
@@ -100,7 +104,16 @@ Deletions or insertions that are not in groups of threes can change the reading 
 	- half of the daughter cells will have this mutation
 3. *ionizing radiation* (x-rays and gamma rays) break the DNA backbone, leading to deletions
 4. *UV radiation* = creates thymine dimmers, causing a kink in the DNA strand and preventing replication of that strand by DNA polymerase
+	- thymine dimers are abnormal bond formation of two adjacent T's within the same strand
 
+**DNA repair mechanism**
+- *base excision repair* = repairs altered base pair
+	- glycosylase recognizes and removes damaged base
+	- AP endonuclease + phosphodiesterase cuts the backbone near the site
+	- DNA polymerase replaces the missing nucleotide + ligase seals the nick
+- *nucleotide excision repair* = repairs thymine dimers replacing a short stretch of nucleotides, using similar process to base excision repair
+- *DNA polymerase proof reading* = repairs nucleotide added during replication, where polymerase detects improper base pairing
+- *methyl-directed mismatch repair* = repairs replication errors missed by proof-reading by identifying mismatch and distinguishes newly synthesized strand
 ### Chromosomal rearrangements
 
 **chromosomal rearrangements** are mutations occurring on a larger scale
@@ -115,3 +128,45 @@ Deletions or insertions that are not in groups of threes can change the reading 
 ![[Pasted image 20261210234236.png|382]] %%iw-row align=center%%
 
 Unequal crossing over between duplication increases or decreases gene copy nmber 
+
+# Cancer Genetics
+
+A few common controls for cell division =
+- division only induced by growth factors (*autocrine stimulation*)
+- division stopping when cells come into contact with other cells (*contact inhibition*)
+- division being controlled by gap junctions
+- *apoptosis* (programmed cell death) which is activated by the expression of genes in a cell starved of growth factor or a cell with heavily damaged DNA
+
+**Types of cancer**
+- carcinoma = epithelial origin (e.g. skin)
+- sarcoma = connective tissue (e.g. bone, cartilage)
+- leukemia = blood-forming tissue (e.g. marrow)
+- lymphoma = cells of the immune tissue (e.g. B-cells)
+
+**oncogenesis** = formation of a cancer involves normal cells being transformed into cancer cells
+- generally speaking, multiple mutations must occur in a cell to make it cancerous
+- environmental mutagens can increase the risk of cancer
+- since cancer is usually caused by multiple mutation accumulated over time, cancer rates also increase with age
+
+**carcinogenesis** = process by which normal cells transform into cancer cells
+- *metastasis* = disruption of local tissue and invasion into distant tissue
+- *angiogenesis* = tumors trigger angiogenesis to stimulate growth of blood capillaries in order to support tumor growth and spread
+
+**Tumor suppressor genes** implement a G1-S checkpoint to prevent cells from going into S phase with damaged DNA
+- cells become cancerous when both copies of a tumor-suppressor gene are mutated and fail to function
+- normally CDK regulated by cyclin D binds to the start checkpoint and commits the cell to proceed to S phase
+
+**p53**
+- in mammals, p53 regulates G1 to S checkpoint
+- detecting DNA damage, p53 induces the expression of p21 which inactivated CDK and stops movement into S phase
+- if the damage cannot be repaired, then p53 concentration increases to a level that will initiate apoptosis
+- approximately 50% of all cancers are associated with mutations in p53
+
+**Retinoblastoma (RB)**
+- regulates G1 to S checkpoint
+- in absence of functional RB, S phase cannot be stopped resulting in uncontrolled cell growth
+
+*Two hit hypothesis* = for a cell to become cancerous, both functional copies of a tumor-suppressed gene must be inactivated in a cell (homozygous recessive)
+
+![[Pasted image 20261211091924.png|455]] %%iw-row align=center%%
+
