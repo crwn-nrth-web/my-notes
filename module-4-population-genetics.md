@@ -9,6 +9,8 @@ changes in populations are found by studying
 - *genotype frequency* = proportion of individuals in a population that are of a particular genotype
 - *phenotype frequency* = proportion of individuals in a population that are of a particular phenotype
 
+## Hardy-Weinberg law
+
 **Hardy-Weinberg law** = defines the relationship between genotype and allele frequencies within a generation from one generation the next
 
 It depends on five assumptions:
@@ -93,3 +95,10 @@ Deletions or insertions that are not in groups of threes can change the reading 
 	- half of the daughter cells will have this mutation
 3. *ionizing radiation* (x-rays and gamma rays) break the DNA backbone, leading to deletions
 4. *UV radiation* = creates thymine dimmers, causing a kink in the DNA strand and preventing replication of that strand by DNA polymerase
+
+### Chromosomal rearrangements
+
+**chromosomal rearrangements** are mutations occurring on a larger scale
+
+**Gene dosage** = the number of times a given gene is present in the genome
+- a deletion of an entire gene or even a segment of a gene results in a single does of that gene product in an otherwise diploid individual (who normally would have two doses)
